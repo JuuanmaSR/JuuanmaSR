@@ -11,8 +11,8 @@ Antes de programar fui mecánico en el sector automotor. Estudié la Tecnicatura
 Superior en Análisis de Sistemas y aprendí a programar en los tiempos libres,
 hasta que se volvió mi trabajo. Hace varios años que trabajo de esto.
 
-Colaboré en [Red de Innovación Local](https://redinnovacionlocal.org),
-[Portal RIL](https://portalril.org) y [GovTech Connect](https://govtechconnect.org).
+Sigo en [Red de Innovación Local](https://redinnovacionlocal.org). Ahí colaboro
+en [Portal RIL](https://portalril.org) y [GovTech Connect](https://govtechconnect.org).
 Aparte tengo proyectos propios: un sistema de pedidos para una distribuidora, que
 sigue en curso, y un dashboard para un taller. Me interesa ver qué se puede
 resolver en otros rubros.
