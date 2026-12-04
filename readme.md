@@ -1,11 +1,24 @@
-# Hola, Mi nombre es Juan María.👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/wordmark-dark.svg">
+  <img src="assets/wordmark-light.svg" alt="Juan María Fernández" width="900">
+</picture>
 
-### Sobre mi
-> Soy un egresado de la Tecnicatura Superior en Análisis de Sistemas, trabaje como mecánico en el sector automotor por mucho tiempo y aprendía sobre programación en mis ratos libres, hoy se convirtió en mi rutina diaria gracias a que estoy trabajando de ello hace ya 3 años, esto fortalece mi pasión por la tecnología y las ganas de aprender cosas nuevas.🧑‍💻
+<sub>Desarrollador full-stack · San Pedro, Buenos Aires</sub>
 
-| Detalle de proyecto | Enlace/Repositorio |
-| ------------- | ------------- |
-| Pokedex - Resultado de la tarea de un curso utilizando React.js  |[Pokedex-Vercel](https://pokedex-in-react.vercel.app/)  [Pokedex](https://github.com/JuuanmaSR/Pokedex-in-React)  |
-| Giffy - Resultado de la tarea de un curso de React  |[Giffy-Vercel](https://giffy-project.vercel.app/)  [Giffy](https://github.com/JuuanmaSR/giffy-project)  |
-| Brand page RIL - Colaboración en el desarrollo de brand page propiedad de Red de Innovacion Local  |[Web-dev](https://dev-redinnovacionlocal.netlify.app/) [Web-oficial](https://www.redinnovacionlocal.org/)|
+---
 
+Antes de programar fui mecánico en el sector automotor. Estudié la Tecnicatura
+Superior en Análisis de Sistemas y aprendí a programar en los tiempos libres,
+hasta que se volvió mi trabajo. Hace varios años que trabajo de esto.
+
+Colaboré en [Red de Innovación Local](https://redinnovacionlocal.org),
+[Portal RIL](https://portalril.org) y [GovTech Connect](https://govtechconnect.org).
+Aparte tengo proyectos propios: un sistema de pedidos para una distribuidora, que
+sigue en curso, y un dashboard para un taller. Me interesa ver qué se puede
+resolver en otros rubros.
+
+Trabajo sobre todo con TypeScript, React y Next.js, y del lado del servidor con
+Laravel y PHP, casi siempre sobre PostgreSQL. También me toca un poco la
+infraestructura y los deploys, casi siempre en Google Cloud.
+
+<sub>La mayoría del código es privado; acá quedan algunas prácticas y experimentos.</sub>
